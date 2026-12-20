@@ -172,9 +172,8 @@ export const projects = [
     categories: ['ai'],
     links: {
       github: 'https://github.com/BFChoueib/projet-ml-prix-maisons',
-      // The GitHub Pages URL for this report returned 404 when this site was built.
-      // Add it back once the page is live:
-      demo: '[ADD LIVE DEMO LINK — GitHub Pages report]',
+      // GitHub Pages report (notebook, report and defense guide), listed on the GitHub repo.
+      demo: 'https://bfchoueib.github.io/projet-ml-prix-maisons/',
     },
     // Real figure taken from the public project repository.
     image: '/projects/house-price-importance.png',

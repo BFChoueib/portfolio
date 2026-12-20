@@ -39,16 +39,16 @@ Everything that is waiting for content is marked in the code with `[ADD …]`. S
 
 | Item | Where | Status |
 |---|---|---|
-| CV PDF | `public/CV_Choueib_Ben_Fraj.pdf` | **Add the file.** The hero “Download CV” button already points to it (`/portfolio/CV_Choueib_Ben_Fraj.pdf` on Pages). |
+| CV PDF | `public/CV_Choueib_Ben_Fraj.pdf` | **Added.** The hero “Download CV” button downloads it (`/portfolio/CV_Choueib_Ben_Fraj.pdf` on Pages). |
 | FactureStock screenshot | `src/data/projects.js` → `image` + `imageAlt` | Currently an original SVG illustration + “screenshot coming soon” note. Drop a real image in `public/projects/` and replace the `[ADD SCREENSHOT …]` value. |
 | Game Library Management screenshot | `src/data/projects.js` → `image` + `imageAlt` | Same as above. |
-| Live demo links | `src/data/projects.js` → `links.demo` | No project has a verified live demo yet, so every “Live demo” button is hidden. Replace the `[ADD LIVE DEMO LINK …]` placeholder or `null` with a real `https://` URL. |
+| Live demo links | `src/data/projects.js` → `links.demo` | House Price Prediction points to its GitHub Pages report. FactureStock, StudyRooms and Game Library Management still use `[ADD LIVE DEMO LINK]` / `null`, so their “Live demo” buttons stay hidden until a real `https://` URL is added. |
 | Repository links | `src/data/projects.js` → `links.github` | Already wired for all four current projects. |
 
 Notes:
 
-- **StudyRooms** and **House Price Prediction** already use real images from the public repositories (`public/projects/studyrooms-chat.jpg` and `public/projects/house-price-importance.png`).
-- The House Price Prediction GitHub Pages URL (`https://bfchoueib.github.io/projet-ml-prix-maisons/`) returned **404** when this site was built, so its “Live demo” button is hidden until the page is live. Add the URL to `links.demo` once it resolves.
+- **StudyRooms** and **House Price Prediction** use real images from the public repositories (`public/projects/studyrooms-chat.jpg` and `public/projects/house-price-importance.png`).
+- The House Price Prediction “Live demo” button opens its GitHub Pages report: `https://bfchoueib.github.io/projet-ml-prix-maisons/` (notebook, report and defense guide).
 - The FactureStock GitHub button points to `BFChoueib/facturestock-soa` (the public microservices version).
 
 ---
@@ -109,7 +109,7 @@ The Open Graph image is `public/og-image.png` (1200×630).
 portfolio/
 ├─ .github/workflows/deploy.yml   # GitHub Pages deployment
 ├─ public/
-│  ├─ CV_Choueib_Ben_Fraj.pdf     # add this file (see checklist)
+│  ├─ CV_Choueib_Ben_Fraj.pdf     # CV downloaded from the hero button
 │  ├─ favicon.svg
 │  ├─ og-image.png
 │  ├─ robots.txt

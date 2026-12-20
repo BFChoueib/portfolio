@@ -12,13 +12,14 @@ export default function Footer({ tr }) {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <a className="brand" href="#top" aria-label={tr.a11y.home}>
+            <a className="brand" href="#top">
               <span className="brand-mark" aria-hidden="true">
                 CB
               </span>
               <span className="brand-name">
-                Choueib<span className="brand-dot">.</span>
+                Choueib<span className="brand-dot" aria-hidden="true">.</span>
               </span>
+              <span className="sr-only"> — {tr.a11y.backToTop}</span>
             </a>
             <p className="footer-tagline">{t.tagline}</p>
 

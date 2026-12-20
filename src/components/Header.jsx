@@ -90,13 +90,14 @@ export default function Header({ locale, onLocaleChange, theme, onToggleTheme, t
         className={`site-header${scrolled || menuOpen ? ' is-scrolled' : ''}${menuOpen ? ' menu-open' : ''}`}
       >
         <div className="container header-inner">
-          <a className="brand" href="#top" aria-label={tr.a11y.home} onClick={closeMenu}>
+          <a className="brand" href="#top" onClick={closeMenu}>
             <span className="brand-mark" aria-hidden="true">
               CB
             </span>
             <span className="brand-name">
-              Choueib<span className="brand-dot">.</span>
+              Choueib<span className="brand-dot" aria-hidden="true">.</span>
             </span>
+            <span className="sr-only"> — {tr.a11y.backToTop}</span>
           </a>
 
           <nav className="primary-nav" aria-label={tr.a11y.mainNav}>
@@ -123,7 +124,7 @@ export default function Header({ locale, onLocaleChange, theme, onToggleTheme, t
                   type="button"
                   className="lang-btn"
                   lang={code}
-                  aria-label={code === 'en' ? 'English' : 'Français'}
+                  aria-label={code === 'en' ? 'EN — English' : 'FR — Français'}
                   aria-pressed={locale === code}
                   onClick={() => onLocaleChange(code)}
                 >

@@ -11,7 +11,6 @@ export const translations = {
     },
     a11y: {
       skipToContent: 'Skip to main content',
-      home: 'Choueib Ben Fraj — back to top',
       mainNav: 'Main navigation',
       mobileNav: 'Mobile navigation',
       footerNav: 'Footer navigation',
@@ -185,7 +184,6 @@ export const translations = {
     },
     a11y: {
       skipToContent: 'Aller au contenu principal',
-      home: 'Choueib Ben Fraj — revenir en haut',
       mainNav: 'Navigation principale',
       mobileNav: 'Navigation mobile',
       footerNav: 'Navigation de pied de page',

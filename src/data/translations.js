@@ -43,7 +43,7 @@ export const translations = {
       seeking: 'PFE 2027 · Web / Software development',
       codeFile: 'profile.js',
       codeComment: '// learning by building',
-      codeDegree: "Licence en génie logiciel et systèmes d?information",
+      codeDegree: "Licence en génie logiciel et systèmes d’information",
       codeSchool: 'Faculté des Sciences de Monastir',
       codeLocation: 'Ksar Hellal, Monastir, Tunisia',
       codeSeeking: 'PFE internship · 2027',

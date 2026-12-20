@@ -48,7 +48,7 @@ Everything that is waiting for content is marked in the code with `[ADD …]`. S
 Notes:
 
 - **StudyRooms** and **House Price Prediction** use real images from the public repositories (`public/projects/studyrooms-chat.jpg` and `public/projects/house-price-importance.png`).
-- The House Price Prediction “Live demo” button opens its GitHub Pages report: `https://bfchoueib.github.io/projet-ml-prix-maisons/` (notebook, report and defense guide).
+- The House Price Prediction “Live demo” button opens its GitHub Pages report: `https://bfchoueib.github.io/projet-ml-prix-maisons/` (notebook and report).
 - The FactureStock GitHub button points to `BFChoueib/facturestock-soa` (the public microservices version).
 
 ---

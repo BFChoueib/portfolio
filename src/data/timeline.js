@@ -10,7 +10,7 @@ export const timeline = [
     period: { en: '2027 · Goal', fr: '2027 · Objectif' },
     title: {
       en: 'End-of-studies internship (PFE)',
-      fr: "Stage de fin d?études (PFE)",
+      fr: "Stage de fin d’études (PFE)",
     },
     org: {
       en: 'Web or software development',
@@ -25,7 +25,7 @@ export const timeline = [
     id: 'licence',
     type: 'education',
     icon: 'graduation',
-    period: { en: 'Now', fr: "Aujourd?hui" },
+    period: { en: 'Now', fr: "Aujourd’hui" },
     title: {
       en: 'Licence en génie logiciel et systèmes d’information',
       fr: 'Licence en génie logiciel et systèmes d’information',

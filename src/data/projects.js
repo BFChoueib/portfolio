@@ -33,11 +33,11 @@ export const projects = [
     title: { en: 'FactureStock', fr: 'FactureStock' },
     summary: {
       en: 'Invoicing and stock management, built first as a Spring Boot + React app and later rebuilt as a microservices system.',
-      fr: "Facturation et gestion de stock, d?abord développée avec Spring Boot et React, puis repensée en microservices.",
+      fr: "Facturation et gestion de stock, d’abord développée avec Spring Boot et React, puis repensée en microservices.",
     },
     description: {
       en: 'FactureStock is an invoicing and stock management application. The first version paired a Spring Boot API with a React (Vite) front end, PostgreSQL persistence, JWT authentication and PDF invoice downloads. It then evolved into FactureStock SOA: invoice-service (REST), stock-service (gRPC) and tax-service (SOAP) sit behind an API Gateway with JWT and Resilience4j. The whole system runs with a single "docker compose up".',
-      fr: "FactureStock est une application de facturation et de gestion de stock. La première version associait une API Spring Boot à une interface React (Vite), une base PostgreSQL, une authentification JWT et le téléchargement des factures en PDF. Le projet a ensuite évolué vers FactureStock SOA : invoice-service (REST), stock-service (gRPC) et tax-service (SOAP) passent par une API Gateway sécurisée par JWT, avec Resilience4j. L?ensemble se lance avec une seule commande « docker compose up ».",
+      fr: "FactureStock est une application de facturation et de gestion de stock. La première version associait une API Spring Boot à une interface React (Vite), une base PostgreSQL, une authentification JWT et le téléchargement des factures en PDF. Le projet a ensuite évolué vers FactureStock SOA : invoice-service (REST), stock-service (gRPC) et tax-service (SOAP) passent par une API Gateway sécurisée par JWT, avec Resilience4j. L’ensemble se lance avec une seule commande « docker compose up ».",
     },
     highlights: [
       {
@@ -86,11 +86,11 @@ export const projects = [
     title: { en: 'StudyRooms', fr: 'StudyRooms' },
     summary: {
       en: 'Real-time study rooms for students: rooms by subject, live chat, presence, file sharing and private messages.',
-      fr: "Des salons d?étude en temps réel pour les étudiants : salles par matière, chat en direct, présence, partage de fichiers et messages privés.",
+      fr: "Des salons d’étude en temps réel pour les étudiants : salles par matière, chat en direct, présence, partage de fichiers et messages privés.",
     },
     description: {
       en: 'StudyRooms is a real-time chat and study rooms app for students. Users join rooms organised by subject, follow online presence and typing indicators, share files, send private messages and browse paginated message history. The stack combines Spring Boot 3.3, PostgreSQL 16, WebSocket STOMP and React, packaged with Docker Compose. JWT is checked on WebSocket connect, and the project includes 18 tests built with JUnit, Mockito and Testcontainers.',
-      fr: "StudyRooms est une application de chat et de salles d?étude en temps réel pour les étudiants. On y rejoint des salles organisées par matière, on suit la présence en ligne et l?indicateur de saisie, on partage des fichiers, on envoie des messages privés et on consulte l?historique paginé. Le projet repose sur Spring Boot 3.3, PostgreSQL 16, WebSocket STOMP et React, le tout empaqueté avec Docker Compose. Le JWT est vérifié à la connexion WebSocket, et le projet comprend 18 tests réalisés avec JUnit, Mockito et Testcontainers.",
+      fr: "StudyRooms est une application de chat et de salles d’étude en temps réel pour les étudiants. On y rejoint des salles organisées par matière, on suit la présence en ligne et l’indicateur de saisie, on partage des fichiers, on envoie des messages privés et on consulte l’historique paginé. Le projet repose sur Spring Boot 3.3, PostgreSQL 16, WebSocket STOMP et React, le tout empaqueté avec Docker Compose. Le JWT est vérifié à la connexion WebSocket, et le projet comprend 18 tests réalisés avec JUnit, Mockito et Testcontainers.",
     },
     highlights: [
       {
@@ -144,11 +144,11 @@ export const projects = [
     },
     summary: {
       en: 'KNN vs Random Forest on California Housing — Random Forest won with R² 0.82 and an MAE of about $31,628.',
-      fr: "KNN face à Random Forest sur California Housing : Random Forest l?emporte avec un R² de 0,82 et une MAE d?environ 31 628 $.",
+      fr: "KNN face à Random Forest sur California Housing : Random Forest l’emporte avec un R² de 0,82 et une MAE d’environ 31 628 $.",
     },
     description: {
-      en: 'A machine learning project comparing KNN (k = 5) and Random Forest (100 trees) on the California Housing dataset (20,640 rows), using scikit-learn and pandas. Random Forest came out on top with R² 0.82 and an MAE of about $31,628. The notebook, report and defense guide are published on GitHub Pages.',
-      fr: "Un projet de machine learning comparant KNN (k = 5) et Random Forest (100 arbres) sur le jeu de données California Housing (20 640 lignes), avec scikit-learn et pandas. Random Forest arrive en tête avec un R² de 0,82 et une MAE d?environ 31 628 $. Le notebook, le rapport et le guide de soutenance sont publiés sur GitHub Pages.",
+      en: 'A machine learning project comparing KNN (k = 5) and Random Forest (100 trees) on the California Housing dataset (20,640 rows), using scikit-learn and pandas. Random Forest came out on top with R² 0.82 and an MAE of about $31,628. The notebook and report are published on GitHub Pages.',
+      fr: "Un projet de machine learning comparant KNN (k = 5) et Random Forest (100 arbres) sur le jeu de données California Housing (20 640 lignes), avec scikit-learn et pandas. Random Forest arrive en tête avec un R² de 0,82 et une MAE d’environ 31 628 $. Le notebook et le rapport sont publiés sur GitHub Pages.",
     },
     highlights: [
       {
@@ -164,15 +164,15 @@ export const projects = [
         fr: 'Meilleur modèle : Random Forest — R² 0,82, MAE d’environ 31 628 $.',
       },
       {
-        en: 'Notebook, report and defense guide on GitHub Pages.',
-        fr: 'Notebook, rapport et guide de soutenance sur GitHub Pages.',
+        en: 'Notebook and report on GitHub Pages.',
+        fr: 'Notebook et rapport sur GitHub Pages.',
       },
     ],
     tech: ['Python', 'scikit-learn', 'pandas', 'KNN', 'Random Forest', 'Jupyter Notebook'],
     categories: ['ai'],
     links: {
       github: 'https://github.com/BFChoueib/projet-ml-prix-maisons',
-      // GitHub Pages report (notebook, report and defense guide), listed on the GitHub repo.
+      // GitHub Pages report (notebook and report), listed on the GitHub repo.
       demo: 'https://bfchoueib.github.io/projet-ml-prix-maisons/',
     },
     // Real figure taken from the public project repository.

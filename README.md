@@ -1,138 +1,54 @@
-# Choueib Ben Fraj — Portfolio
+# Choueib Ben Fraj — Software Engineering Student
 
-Personal portfolio of **Choueib Ben Fraj**, Software Engineering Student at the Faculté des Sciences de Monastir, Tunisia. Built with React, Vite and plain CSS.
+Hi, I’m **Choueib Ben Fraj**, a computer science student in the Licence en génie logiciel et systèmes d’information at the Faculté des Sciences de Monastir, Tunisia. I’m based in Ksar Hellal, Monastir, and I’m looking for a 2027 end-of-studies internship (PFE) in web or software development.
 
-- Dark theme by default, with a persistent light/dark toggle
-- English by default, with a complete EN/FR toggle
-- Responsive from 320 px phones to wide desktops
-- Filterable projects with an accessible detail dialog
-- Subtle scroll reveals and entrance animations (disabled for reduced-motion users)
-- Self-hosted Inter and JetBrains Mono fonts via Fontsource
-- SEO basics: title, meta description, Open Graph/Twitter tags, JSON-LD, sitemap, robots.txt
-- Automatic deployment to GitHub Pages via GitHub Actions
+This repository contains my personal portfolio: a responsive bilingual site presenting who I am, my skills, my projects, my journey and how to reach me.
 
-**Live site (after Pages is enabled):** https://bfchoueib.github.io/portfolio/
+## About me
 
----
+- **Education:** Licence en génie logiciel et systèmes d’information — Faculté des Sciences de Monastir
+- **Location:** Ksar Hellal, Monastir, Tunisia
+- **Seeking:** 2027 end-of-studies internship (PFE) in web or software development
+- **Languages:** Arabic (native), French (intermediate), English (intermediate)
+- **Soft skills:** Teamwork, responsible, creative, adaptable
+- **Interests:** Video games, arts, literature
+- **Clubs:** Tech Titan — IoT and computer science club (2024–2025); Game Development Club (2025–2026)
 
-## Run locally
+## What’s on the site
 
-```bash
-npm install
-npm run dev
-```
+- **Hero & About** — who I am, my background and what I’m looking for
+- **Skills** — Backend, Frontend, Databases, DevOps, AI/ML, Games & IoT
+- **Projects** — filterable project cards with detailed views
+- **Journey** — education, clubs and my 2027 PFE goal
+- **Contact** — email, LinkedIn and GitHub
+- **Features** — dark/light theme, English/French toggle, responsive layout and accessible navigation
 
-Vite serves the site at **http://localhost:5173/portfolio/** because the base path is `/portfolio/`.
+## Skills
 
-```bash
-npm run build     # production build in dist/
-npm run preview   # preview the production build
-```
+- **Backend:** Java, Spring Boot, Python
+- **Frontend:** React, HTML, CSS
+- **Databases:** SQL, PostgreSQL, MongoDB
+- **DevOps:** Docker, Git/GitHub
+- **AI/ML:** Python, scikit-learn, pandas
+- **Games & IoT:** Godot, Arduino, C
 
-Requires Node.js 20.19+ or 22.12+ (the GitHub Actions workflow uses Node 22).
+## Projects
 
----
-
-## What still needs your input
-
-Everything that is waiting for content is marked in the code with `[ADD …]`. Search the repo for `[ADD` to find all of them. The UI hides buttons whose link is still a placeholder, so nothing looks broken.
-
-| Item | Where | Status |
+| Project | Description | Stack |
 |---|---|---|
-| CV PDF | `public/CV_Choueib_Ben_Fraj.pdf` | **Added.** The hero “Download CV” button downloads it (`/portfolio/CV_Choueib_Ben_Fraj.pdf` on Pages). |
-| FactureStock screenshot | `src/data/projects.js` → `image` + `imageAlt` | Currently an original SVG illustration + “screenshot coming soon” note. Drop a real image in `public/projects/` and replace the `[ADD SCREENSHOT …]` value. |
-| Game Library Management screenshot | `src/data/projects.js` → `image` + `imageAlt` | Same as above. |
-| Live demo links | `src/data/projects.js` → `links.demo` | House Price Prediction points to its GitHub Pages report. FactureStock, StudyRooms and Game Library Management still use `[ADD LIVE DEMO LINK]` / `null`, so their “Live demo” buttons stay hidden until a real `https://` URL is added. |
-| Repository links | `src/data/projects.js` → `links.github` | Already wired for all four current projects. |
+| **FactureStock** | Invoicing and stock management app, first built with Spring Boot + React (Vite), PostgreSQL, JWT authentication and PDF invoices; later rebuilt as microservices (REST, gRPC, SOAP, API Gateway, Resilience4j, Docker Compose). | Java, Spring Boot, React, PostgreSQL, Docker |
+| **StudyRooms** | Real-time chat and study rooms app for students with rooms by subject, presence, typing indicator, file sharing, private messages, paginated history and 18 tests. | Spring Boot 3.3, PostgreSQL 16, WebSocket STOMP, React, Docker Compose |
+| **House Price Prediction** | Machine learning comparison of KNN (k = 5) and Random Forest (100 trees) on California Housing (20,640 rows); Random Forest won with R² 0.82 and an MAE of about $31,628. | Python, scikit-learn, pandas |
+| **Game Library Management** | Console game library inspired by Steam, with user and admin roles, UML diagrams and SQLite persistence. | Java 17, OOP, SQLite, JDBC, Git |
 
-Notes:
+## Live portfolio
 
-- **StudyRooms** and **House Price Prediction** use real images from the public repositories (`public/projects/studyrooms-chat.jpg` and `public/projects/house-price-importance.png`).
-- The House Price Prediction “Live demo” button opens its GitHub Pages report: `https://bfchoueib.github.io/projet-ml-prix-maisons/` (notebook and report).
-- The FactureStock GitHub button points to `BFChoueib/facturestock-soa` (the public microservices version).
+**https://bfchoueib.github.io/portfolio/**
 
----
+Built with React, Vite and plain CSS, and deployed on GitHub Pages.
 
-## Project content: one data file
+## Connect
 
-All project content lives in [`src/data/projects.js`](src/data/projects.js). To add a project, copy an object in the `projects` array and edit it:
-
-```js
-{
-  id: 'my-project',                         // unique slug
-  title: { en: 'My Project', fr: 'Mon Projet' },
-  summary: { en: '…', fr: '…' },            // card text
-  description: { en: '…', fr: '…' },        // dialog overview
-  highlights: [{ en: '…', fr: '…' }],       // dialog bullet points
-  tech: ['Java', 'React'],
-  categories: ['web'],                      // web | backend | ai | games
-  links: { github: 'https://…', demo: '[ADD LIVE DEMO LINK]' },
-  image: '[ADD SCREENSHOT — description, 1600×1000]',
-  imageAlt: { en: '…', fr: '…' },
-  visual: 'invoices',                       // fallback illustration while no image
-  status: null,                             // or { en: 'In progress', fr: 'En cours' }
-}
-```
-
-- **Buttons appear automatically** when `links.github` / `links.demo` is a valid `http(s)` URL. Placeholders and `null` hide them.
-- **Images:** use a path under `public/`, e.g. `'/projects/my-project.webp'` with `imageFit: 'cover'` (default) or `'contain'`. Until then, `image` should start with `[ADD` and the card shows a generated illustration.
-- **Fallback illustrations:** available `visual` keys are `invoices`, `library` and `chart` (see `src/components/ProjectArtwork.jsx`). Any other `visual` value falls back to the `invoices` artwork.
-- **Filters** live in `projectFilters` at the bottom of `projects.js`; labels are in `src/data/translations.js` under `projects.filters` (EN + FR). The current filters are All, Web, Backend / Microservices, AI / ML, Games. If you add an IoT project, add `'iot'` to `projectFilters`, both `filters` objects in translations, and include `'iot'` in the project's `categories`.
-- **CV, email, social links and skill groups** are in `src/data/profile.js`.
-- **Timeline** content is in `src/data/timeline.js`.
-- **Interface copy** (EN/FR) is in `src/data/translations.js`.
-
----
-
-## Deployment (GitHub Pages)
-
-The repo is configured for `https://bfchoueib.github.io/portfolio/`:
-
-1. `vite.config.js` sets `base: '/portfolio/'`.
-2. `.github/workflows/deploy.yml` builds with Node 22 and deploys `dist/` through GitHub Pages Actions on every push to `main` (or manual `workflow_dispatch`).
-3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. Push to `main` and the workflow publishes the site.
-
-If you later use a custom domain or a `BFChoueib.github.io` user-site repository:
-
-- change `base` in `vite.config.js` to `'/'`;
-- update the canonical, Open Graph (`og:url`, `og:image`) and JSON-LD URLs in `index.html`;
-- update `public/robots.txt` and `public/sitemap.xml`.
-
-The Open Graph image is `public/og-image.png` (1200×630).
-
----
-
-## Structure
-
-```text
-portfolio/
-├─ .github/workflows/deploy.yml   # GitHub Pages deployment
-├─ public/
-│  ├─ CV_Choueib_Ben_Fraj.pdf     # CV downloaded from the hero button
-│  ├─ favicon.svg
-│  ├─ og-image.png
-│  ├─ robots.txt
-│  ├─ sitemap.xml
-│  └─ projects/                   # real project images
-├─ src/
-│  ├─ components/                 # Header, Hero, About, Skills, Projects, Journey, Contact, Footer, Modal, Artwork, Icon…
-│  ├─ data/
-│  │  ├─ profile.js               # contact info, socials, skill groups
-│  │  ├─ projects.js              # all project content
-│  │  ├─ timeline.js              # education, clubs, goal
-│  │  └─ translations.js          # EN/FR interface copy
-│  ├─ styles/                     # tokens.css, layout.css, sections.css, projects.css
-│  ├─ App.jsx
-│  ├─ main.jsx
-│  └─ utils.js
-├─ index.html
-├─ vite.config.js
-└─ package.json
-```
-
----
-
-## Privacy
-
-The public site contains **no phone number**, no company or internship names, and no analytics or third-party trackers.
+- **Email:** choueib217@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/choueib-ben-fraj/
+- **GitHub:** https://github.com/BFChoueib

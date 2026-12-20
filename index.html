@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#060a13" />
+
+    <title>Choueib Ben Fraj — Software Engineering Student</title>
+    <meta
+      name="description"
+      content="Portfolio of Choueib Ben Fraj, a software engineering student at the Faculté des Sciences de Monastir, Tunisia. Web and software projects with Java, Spring Boot, React and Python — open to a 2027 PFE internship."
+    />
+    <meta name="author" content="Choueib Ben Fraj" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://bfchoueib.github.io/portfolio/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Choueib Ben Fraj — Portfolio" />
+    <meta property="og:title" content="Choueib Ben Fraj — Software Engineering Student" />
+    <meta
+      property="og:description"
+      content="Web and software projects with Java, Spring Boot, React and Python. Open to a 2027 PFE internship."
+    />
+    <meta property="og:url" content="https://bfchoueib.github.io/portfolio/" />
+    <meta property="og:image" content="https://bfchoueib.github.io/portfolio/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Choueib Ben Fraj — Software Engineering Student. Java, Spring Boot, React and Python."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Choueib Ben Fraj — Software Engineering Student" />
+    <meta
+      name="twitter:description"
+      content="Web and software projects with Java, Spring Boot, React and Python. Open to a 2027 PFE internship."
+    />
+    <meta name="twitter:image" content="https://bfchoueib.github.io/portfolio/og-image.png" />
+
+    <!-- Avoid a flash of the wrong theme or language before React loads. -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('portfolio-theme');
+          document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+          var locale = localStorage.getItem('portfolio-locale');
+          if (locale === 'fr') document.documentElement.lang = 'fr';
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Choueib Ben Fraj",
+        "jobTitle": "Software Engineering Student",
+        "email": "mailto:choueib217@gmail.com",
+        "url": "https://bfchoueib.github.io/portfolio/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ksar Hellal",
+          "addressRegion": "Monastir",
+          "addressCountry": "TN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Faculté des Sciences de Monastir"
+        },
+        "knowsAbout": [
+          "Java",
+          "Spring Boot",
+          "React",
+          "Python",
+          "PostgreSQL",
+          "MongoDB",
+          "Docker",
+          "Godot",
+          "Arduino"
+        ],
+        "sameAs": [
+          "https://github.com/BFChoueib",
+          "https://www.linkedin.com/in/choueib-ben-fraj/"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 2rem; font-family: system-ui, sans-serif; color: #f3f6fc; background: #060a13; min-height: 100vh">
+        <h1>Choueib Ben Fraj — Software Engineering Student</h1>
+        <p>This portfolio needs JavaScript to display. You can reach me at <a href="mailto:choueib217@gmail.com" style="color: #84b3ff">choueib217@gmail.com</a> or on <a href="https://www.linkedin.com/in/choueib-ben-fraj/" style="color: #84b3ff">LinkedIn</a>.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bfchoueib.github.io/portfolio/sitemap.xml
